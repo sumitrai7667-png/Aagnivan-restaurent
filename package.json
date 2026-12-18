@@ -1,0 +1,52 @@
+{
+  "name": "agnivaan-grill-house",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agnivaan Grill House â€” restaurant website, online ordering and management platform",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "db:reset": "node scripts/db-reset.mjs",
+    "db:seed": "node scripts/seed-real.mjs",
+    "db:studio": "node scripts/db-inspect.mjs",
+    "test:api": "node tests/api/run.mjs",
+    "test:e2e": "node tests/e2e/run.mjs",
+    "test:layout": "node tests/e2e/layout-audit.mjs",
+    "test": "node tests/api/run.mjs && node tests/e2e/run.mjs",
+    "photos": "node scripts/fetch-photos.mjs",
+    "photos:optimize": "node scripts/optimize-photos.mjs",
+    "menu:extract": "node scripts/extract-menu.mjs",
+    "check:images": "node scripts/check-images.mjs",
+    "db:export-supabase": "node scripts/export-supabase-seed.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.45.4",
+    "better-sqlite3": "11.10.0",
+    "class-variance-authority": "0.7.0",
+    "clsx": "2.1.1",
+    "lucide-react": "0.454.0",
+    "motion": "12.23.12",
+    "next": "15.5.29",
+    "qrcode": "1.5.4",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "sharp": "0.33.5",
+    "tailwind-merge": "2.5.4",
+    "zod": "3.23.8"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "7.6.11",
+    "@types/node": "22.7.5",
+    "@types/qrcode": "1.5.5",
+    "@types/react": "19.0.1",
+    "@types/react-dom": "19.0.1",
+    "autoprefixer": "10.4.20",
+    "playwright": "^1.49.1",
+    "postcss": "8.4.47",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.6.3"
+  }
+}

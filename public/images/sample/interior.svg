@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Sample interior photograph placeholder">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#F5F0E8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171717"/>
+      <stop offset="1" stop-color="#0B0B0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#fade)"/>
+  <rect width="1200" height="900" fill="url(#grid)"/>
+  <g opacity="0.9">
+    <rect x="72" y="72" width="70" height="70" fill="#F5F0E8" opacity="0.08"/>
+    <path transform="translate(78 76) scale(1.5)" d="M24 8c4.6 5.2 9.2 9.2 9.2 15.4 0 5.6-4.1 9.8-9.2 9.8s-9.2-4.2-9.2-9.8C14.8 17.2 19.4 13.2 24 8Z" fill="#D65A2F"/>
+  </g>
+  <text x="72" y="640" fill="#C6A56B" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="7" font-weight="700">SAMPLE PHOTOGRAPH</text>
+  <text x="68" y="740" fill="#F5F0E8" font-family="Arial Black, Arial, sans-serif" font-size="64" font-weight="900" letter-spacing="-2">INTERIOR</text>
+  <text x="72" y="790" fill="#8B8781" font-family="Arial, Helvetica, sans-serif" font-size="20">Owner photography pending — replace in Admin → Settings → Gallery</text>
+  <rect x="72" y="828" width="200" height="3" fill="#D65A2F"/>
+</svg>

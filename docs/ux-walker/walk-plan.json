@@ -1,0 +1,12 @@
+{
+  "url": "http://localhost:3000",
+  "session": "agnivaan-check",
+  "plan": [
+    {"id": "STORY-001", "action": "walk", "reason": "never walked"},
+    {"id": "STORY-002", "action": "walk", "reason": "never walked"},
+    {"id": "STORY-003", "action": "walk", "reason": "never walked; no coupons in DB, error path only"},
+    {"id": "STORY-004", "action": "walk", "reason": "never walked"},
+    {"id": "STORY-005", "action": "walk", "reason": "never walked"},
+    {"id": "STORY-006", "action": "walk", "reason": "never walked"}
+  ]
+}

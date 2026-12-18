@@ -1,0 +1,98 @@
+﻿== Agnivaan Grill & Starter's
+   Soya Chap Grilled | 279
+   Paneer Tikka Grilled | 319
+   Grilled Bhutta | 199
+   Mushroom Grilled | 259
+   Achari Paneer Tikka Grilled | 339
+   Paneer Malai Tikka Grilled | 319
+   Fry veg kabab | 249
+   Dahi Kabab | 269
+   Honey Chilli Pineapple | 189
+   Crispy Corn | 159
+   Chicken Tikka Grilled | 339
+   Chicken Malai Tikka Grilled | 339
+   Chicken Seekh Kebab | 370
+   Agnivaan Chicken Wingettes | 235
+   Tandoori Tangdi | 289
+   Chicken Pahadi Kebab | 369
+   Reshmi Chicken Tikka | 319
+   Chicken Tender | 269
+== Main Course
+   Paneer Butter Masala | 279
+   Veg Kolhapuri | 169
+   Malai Kofta | 249
+   Paneer Masala | 219
+   Dal Makhani | 269
+   Soya Chap Gravy | 289
+   Mix Veg | 199
+   Mutter Paneer | 249
+   Kadhai Paneer | 259
+   Dal Tadka | 159
+   Dal Fry | 149
+   Paneer Tikka Masala | 269
+   Paneer Lababdar | 319
+   Agnivaan Veg Diwani ( Agnivaan Special ) | 199
+   Butter Chicken | 299
+   Dum Ka Murgh | 269
+   Desi Chicken Chakhna | 299
+   Chicken Lababdar | 259
+   Chicken Tikka Masala | 249
+   Chicken Peshawari | 279
+   Kadhai Chicken Masala | 249
+   Lal Mans | 469
+   Mutton Rogan Gosh | 469
+   Tawa Fish Curry | 269
+   Chicken Hariyali | 299
+== Chinese
+   Honey Chilli Potato | 169
+   Chicken Chilli | 299
+   Paneer Chilli | 299
+   Mushroom Chilli | 279
+   Veg Manchurian | 269
+   Hot Garlic Wings | 179
+   Chicken Lolipop | 229
+   Chicken 65 | 289
+   Veg Fried Rice | 149
+   Chicken Fried Rice | 219
+   Chicken Noodles | 279
+   Chilli Garlic Noodles | 229
+   Hakka Noodles | 189
+== Soups
+   Veg Manchow Soup | 179
+   Chicken Manchow Soup | 199
+   Lemon Coriander Soup | 189
+   Sweet Corn Soup | 209
+== Rice
+   Steam Rice | 90
+   Jeer Rice | 100
+   Lemon Rice | 119
+== Tandoori Roti and Naan
+   Plain Roti | 20
+   Butter Roti | 25
+   Plain Naan | 30
+   Butter Naan | 35
+   Butter Garlic Naan | 40
+   Cheese Garlic Naan | 69
+   Masala Kulche | 79
+   Paneer Kulche | 89
+== Egg Special
+   Tawa Fry Egg | 59
+   Omelette | 65
+   Chesse Omelette | 95
+   Achari Egg Masala | 169
+   Egg Bhurji | 79
+   Sunny Side Egg | 69
+== Salads
+   Green Salad | 90
+   Cottage chess salad | 99
+   Kimchi Salad | 69
+   Russian Salad | 99
+   Garlic Butter Mushroom Salad | 110
+== Thali/meals
+   Full Veg Thali | 359
+   Half Veg Thali | 259
+   Agnivaan Special Veg Thali | 409
+   Agnivaan Premium Veg Thali | 669
+   Full Non~Veg Thali | 409
+   Half Non~Veg Thali | 309
+   Agnivaan Premium Non~Ven Thali | 759

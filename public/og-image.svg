@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0B0B0B"/>
+  <rect x="0" y="0" width="8" height="630" fill="#D65A2F"/>
+  <g opacity="0.12">
+    <circle cx="1010" cy="120" r="180" fill="#C6A56B"/>
+    <circle cx="1080" cy="520" r="150" fill="#D65A2F"/>
+  </g>
+  <g transform="translate(80 96)">
+    <rect width="56" height="56" fill="#F5F0E8" opacity="0.08"/>
+    <path transform="translate(4 4)" d="M24 8c4.6 5.2 9.2 9.2 9.2 15.4 0 5.6-4.1 9.8-9.2 9.8s-9.2-4.2-9.2-9.8C14.8 17.2 19.4 13.2 24 8Z" fill="#D65A2F"/>
+  </g>
+  <text x="80" y="200" fill="#C6A56B" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="7" font-weight="700">GIRIDIH · JHARKHAND</text>
+  <text x="76" y="330" fill="#F5F0E8" font-family="Arial Black, Arial, sans-serif" font-size="96" font-weight="900" letter-spacing="-3">WHERE FIRE</text>
+  <text x="76" y="432" fill="#D65A2F" font-family="Arial Black, Arial, sans-serif" font-size="96" font-weight="900" letter-spacing="-3">MEETS FLAVOUR.</text>
+  <text x="80" y="492" fill="#F5F0E8" opacity="0.7" font-family="Arial, Helvetica, sans-serif" font-size="24">Agnivaan Grill House — Indian BBQ, live grill &amp; family dining</text>
+  <rect x="80" y="530" width="240" height="3" fill="#C6A56B"/>
+  <text x="80" y="578" fill="#8B8781" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="4">AGNIVAAN GRILL HOUSE</text>
+</svg>

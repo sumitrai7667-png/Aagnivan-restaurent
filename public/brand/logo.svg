@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" width="320" height="96" role="img" aria-label="Agnivaan Grill House">
+  <title>Agnivaan Grill House</title>
+  <rect width="320" height="96" fill="#171717"/>
+  <!-- flame mark -->
+  <g transform="translate(16 16)">
+    <path d="M32 0c2 10-9 13-9 23 0 6 4 9 4 15 0 4-3 7-7 7-6 0-10-6-10-13C10 18 26 14 32 0Z" fill="#D65A2F"/>
+    <path d="M22 46c-8 0-14-7-14-16 0-4 1-8 3-11 1 7 5 10 9 12-3-6-2-13 2-18 0 8 8 12 8 21 0 6-3 12-8 12Z" fill="#C6A56B"/>
+    <rect x="0" y="56" width="46" height="4" fill="#8B8781"/>
+  </g>
+  <!-- wordmark -->
+  <text x="78" y="46" font-family="Archivo, Arial Black, sans-serif" font-size="30" font-weight="900" letter-spacing="1" fill="#F5F0E8">AGNIVAAN</text>
+  <text x="79" y="70" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="6.5" fill="#C6A56B">GRILL HOUSE</text>
+</svg>

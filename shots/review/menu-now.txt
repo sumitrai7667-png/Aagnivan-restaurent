@@ -1,0 +1,92 @@
+﻿tables: , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , 
+menu_items cols: id, category_id, slug, name_en, name_hi, description_en, description_hi, price_paise, compare_at_price_paise, image_url, food_type, spice_level, prep_time_minutes, is_available, is_featured, is_archived, is_combo, sort_order, is_demo, created_at, updated_at
+items: 89
+Agnivaan Grill & Starter's	Soya Chap Grilled	27900	/images/menu/soya-chap-grilled.jpg
+Agnivaan Grill & Starter's	Paneer Tikka Grilled	31900	/images/menu/paneer-tikka-grilled.jpg
+Agnivaan Grill & Starter's	Grilled Bhutta	19900	/images/menu/soya-chap-grilled.jpg
+Agnivaan Grill & Starter's	Mushroom Grilled	25900	/images/menu/mushroom-grilled.jpg
+Agnivaan Grill & Starter's	Achari Paneer Tikka Grilled	33900	/images/menu/achari-paneer-tikka-grilled.jpg
+Agnivaan Grill & Starter's	Paneer Malai Tikka Grilled	31900	/images/menu/paneer-malai-tikka-grilled.jpg
+Agnivaan Grill & Starter's	Fry veg kabab	24900	/images/menu/soya-chap-grilled.jpg
+Agnivaan Grill & Starter's	Dahi Kabab	26900	/images/menu/soya-chap-grilled.jpg
+Agnivaan Grill & Starter's	Honey Chilli Pineapple	18900	/images/menu/honey-chilli-potato.jpg
+Agnivaan Grill & Starter's	Crispy Corn	15900	/images/menu/honey-chilli-potato.jpg
+Agnivaan Grill & Starter's	Chicken Tikka Grilled	33900	/images/menu/chicken-tikka-grilled.jpg
+Agnivaan Grill & Starter's	Chicken Malai Tikka Grilled	33900	/images/menu/chicken-malai-tikka-grilled.jpg
+Agnivaan Grill & Starter's	Chicken Seekh Kebab	37000	/images/menu/chicken-seekh-kebab.jpg
+Agnivaan Grill & Starter's	Agnivaan Chicken Wingettes	23500	/images/menu/agnivaan-chicken-wingettes.jpg
+Agnivaan Grill & Starter's	Tandoori Tangdi	28900	/images/menu/soya-chap-grilled.jpg
+Agnivaan Grill & Starter's	Chicken Pahadi Kebab	36900	/images/menu/chicken-pahadi-kebab.jpg
+Agnivaan Grill & Starter's	Reshmi Chicken Tikka	31900	/images/menu/reshmi-chicken-tikka.jpg
+Agnivaan Grill & Starter's	Chicken Tender	26900	/images/menu/chicken-tender.jpg
+Main Course	Paneer Butter Masala	27900	/images/menu/paneer-butter-masala.jpg
+Main Course	Veg Kolhapuri	16900	/images/menu/honey-chilli-potato.jpg
+Main Course	Malai Kofta	24900	/images/menu/honey-chilli-potato.jpg
+Main Course	Paneer Masala	21900	/images/menu/paneer-masala.jpg
+Main Course	Dal Makhani	26900	/images/menu/dal-makhani.jpg
+Main Course	Soya Chap Gravy	28900	/images/menu/soya-chap-gravy.jpg
+Main Course	Mix Veg	19900	/images/menu/honey-chilli-potato.jpg
+Main Course	Mutter Paneer	24900	/images/menu/mutter-paneer.jpg
+Main Course	Kadhai Paneer	25900	/images/menu/kadhai-paneer.jpg
+Main Course	Dal Tadka	15900	/images/menu/dal-tadka.jpg
+Main Course	Dal Fry	14900	/images/menu/dal-fry.jpg
+Main Course	Paneer Tikka Masala	26900	/images/menu/paneer-tikka-masala.jpg
+Main Course	Paneer Lababdar	31900	/images/menu/paneer-lababdar.jpg
+Main Course	Agnivaan Veg Diwani ( Agnivaan Special )	19900	/images/menu/honey-chilli-potato.jpg
+Main Course	Butter Chicken	29900	/images/menu/butter-chicken.jpg
+Main Course	Dum Ka Murgh	26900	/images/menu/chicken-tender.jpg
+Main Course	Desi Chicken Chakhna	29900	/images/menu/desi-chicken-chakhna.jpg
+Main Course	Chicken Lababdar	25900	/images/menu/chicken-lababdar.jpg
+Main Course	Chicken Tikka Masala	24900	/images/menu/chicken-tikka-masala.jpg
+Main Course	Chicken Peshawari	27900	/images/menu/chicken-tender.jpg
+Main Course	Kadhai Chicken Masala	24900	/images/menu/kadhai-chicken-masala.jpg
+Main Course	Lal Mans	46900	/images/menu/lal-mans.jpg
+Main Course	Mutton Rogan Gosh	46900	/images/menu/mutton-rogan-gosh.jpg
+Main Course	Tawa Fish Curry	26900	/images/menu/tawa-fish-curry.jpg
+Main Course	Chicken Hariyali	29900	/images/menu/chicken-hariyali.jpg
+Chinese	Honey Chilli Potato	16900	/images/menu/honey-chilli-potato.jpg
+Chinese	Chicken Chilli	29900	/images/menu/chicken-tender.jpg
+Chinese	Paneer Chilli	29900	/images/menu/paneer-tikka-grilled.jpg
+Chinese	Mushroom Chilli	27900	/images/menu/mushroom-chilli.jpg
+Chinese	Veg Manchurian	26900	/images/menu/honey-chilli-potato.jpg
+Chinese	Hot Garlic Wings	17900	/images/menu/hot-garlic-wings.jpg
+Chinese	Chicken Lolipop	22900	/images/menu/chicken-lolipop.jpg
+Chinese	Chicken 65	28900	/images/menu/chicken-65.jpg
+Chinese	Veg Fried Rice	14900	/images/menu/veg-fried-rice.jpg
+Chinese	Chicken Fried Rice	21900	/images/menu/chicken-fried-rice.jpg
+Chinese	Chicken Noodles	27900	/images/menu/chicken-noodles.jpg
+Chinese	Chilli Garlic Noodles	22900	/images/menu/chilli-garlic-noodles.jpg
+Chinese	Hakka Noodles	18900	/images/menu/hakka-noodles.jpg
+Soups	Veg Manchow Soup	17900	/images/menu/veg-manchow-soup.jpg
+Soups	Chicken Manchow Soup	19900	/images/menu/chicken-manchow-soup.jpg
+Soups	Lemon Coriander Soup	18900	/images/menu/lemon-coriander-soup.jpg
+Soups	Sweet Corn Soup	20900	/images/menu/sweet-corn-soup.jpg
+Rice	Steam Rice	9000	/images/menu/steam-rice.jpg
+Rice	Jeer Rice	10000	/images/menu/jeer-rice.jpg
+Rice	Lemon Rice	11900	/images/menu/lemon-rice.jpg
+Tandoori Roti & Naan	Plain Roti	2000	/images/menu/butter-roti.jpg
+Tandoori Roti & Naan	Butter Roti	2500	/images/menu/butter-roti.jpg
+Tandoori Roti & Naan	Plain Naan	3000	/images/menu/plain-naan.jpg
+Tandoori Roti & Naan	Butter Naan	3500	/images/menu/butter-naan.jpg
+Tandoori Roti & Naan	Butter Garlic Naan	4000	/images/menu/butter-garlic-naan.jpg
+Tandoori Roti & Naan	Cheese Garlic Naan	6900	/images/menu/cheese-garlic-naan.jpg
+Tandoori Roti & Naan	Masala Kulche	7900	/images/menu/masala-kulche.jpg
+Tandoori Roti & Naan	Paneer Kulche	8900	/images/menu/paneer-kulche.jpg
+Egg Special	Tawa Fry Egg	5900	/images/menu/tawa-fry-egg.jpg
+Egg Special	Omelette	6500	/images/menu/tawa-fry-egg.jpg
+Egg Special	Chesse Omelette	9500	/images/menu/tawa-fry-egg.jpg
+Egg Special	Achari Egg Masala	16900	/images/menu/achari-egg-masala.jpg
+Egg Special	Egg Bhurji	7900	/images/menu/egg-bhurji.jpg
+Egg Special	Sunny Side Egg	6900	/images/menu/sunny-side-egg.jpg
+Salads	Green Salad	9000	/images/menu/green-salad.jpg
+Salads	Cottage chess salad	9900	/images/menu/cottage-chess-salad.jpg
+Salads	Kimchi Salad	6900	/images/menu/kimchi-salad.jpg
+Salads	Russian Salad	9900	/images/menu/russian-salad.jpg
+Salads	Garlic Butter Mushroom Salad	11000	/images/menu/garlic-butter-mushroom-salad.jpg
+Thali & Meals	Full Veg Thali	35900	/images/menu/full-veg-thali.jpg
+Thali & Meals	Half Veg Thali	25900	/images/menu/half-veg-thali.jpg
+Thali & Meals	Agnivaan Special Veg Thali	40900	/images/menu/agnivaan-special-veg-thali.jpg
+Thali & Meals	Agnivaan Premium Veg Thali	66900	/images/menu/agnivaan-premium-veg-thali.jpg
+Thali & Meals	Full Non~Veg Thali	40900	/images/menu/full-non-veg-thali.jpg
+Thali & Meals	Half Non~Veg Thali	30900	/images/menu/half-non-veg-thali.jpg
+Thali & Meals	Agnivaan Premium Non~Ven Thali	75900	/images/menu/agnivaan-premium-non-ven-thali.jpg

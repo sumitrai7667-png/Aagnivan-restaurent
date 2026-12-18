@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Sample grill photograph placeholder">
+  <defs>
+    <linearGradient id="embers" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#D65A2F" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#8f3416" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#0B0B0B" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#0B0B0B"/>
+  <rect y="380" width="1200" height="520" fill="url(#embers)"/>
+  <g stroke="#F5F0E8" stroke-opacity="0.16" stroke-width="6">
+    <path d="M120 640h960"/>
+    <path d="M160 700h880"/>
+    <path d="M210 760h780"/>
+  </g>
+  <g fill="none" stroke="#C6A56B" stroke-width="5" stroke-linecap="square" stroke-opacity="0.8">
+    <path d="M340 640V470"/>
+    <path d="M480 640V450"/>
+    <path d="M620 640V455"/>
+    <path d="M760 640V470"/>
+    <path d="M900 640V450"/>
+  </g>
+  <g fill="#D65A2F">
+    <rect x="332" y="500" width="16" height="44" rx="6"/>
+    <rect x="472" y="480" width="16" height="48" rx="6"/>
+    <rect x="612" y="486" width="16" height="46" rx="6"/>
+    <rect x="752" y="500" width="16" height="44" rx="6"/>
+    <rect x="892" y="480" width="16" height="48" rx="6"/>
+  </g>
+  <text x="72" y="120" fill="#C6A56B" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="7" font-weight="700">SAMPLE PHOTOGRAPH</text>
+  <text x="68" y="220" fill="#F5F0E8" font-family="Arial Black, Arial, sans-serif" font-size="64" font-weight="900" letter-spacing="-2">LIVE GRILL</text>
+  <text x="72" y="270" fill="#8B8781" font-family="Arial, Helvetica, sans-serif" font-size="20">Illustration placeholder — replace with the restaurant&apos;s own photo</text>
+</svg>

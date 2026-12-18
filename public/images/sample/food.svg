@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Sample food photograph placeholder">
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.4" fill="#F5F0E8" fill-opacity="0.10"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#2A1A12"/>
+      <stop offset="1" stop-color="#0B0B0B"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#glow)"/>
+  <rect width="1200" height="900" fill="url(#dots)"/>
+  <circle cx="600" cy="380" r="180" fill="none" stroke="#C6A56B" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="600" cy="380" r="120" fill="#D65A2F" fill-opacity="0.10"/>
+  <path transform="translate(560 320) scale(1.7)" d="M24 8c4.6 5.2 9.2 9.2 9.2 15.4 0 5.6-4.1 9.8-9.2 9.8s-9.2-4.2-9.2-9.8C14.8 17.2 19.4 13.2 24 8Z" fill="#D65A2F"/>
+  <text x="600" y="640" text-anchor="middle" fill="#C6A56B" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="7" font-weight="700">SAMPLE PHOTOGRAPH</text>
+  <text x="600" y="710" text-anchor="middle" fill="#F5F0E8" font-family="Arial Black, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="-1">FOOD</text>
+  <text x="600" y="756" text-anchor="middle" fill="#8B8781" font-family="Arial, Helvetica, sans-serif" font-size="19">Owner photography pending — dishes are not real photos yet</text>
+</svg>
